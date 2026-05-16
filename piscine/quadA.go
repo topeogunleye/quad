@@ -19,7 +19,7 @@ func QuadA(x, y int) {
 		z01.PrintRune('\n')
 	}
 
-	printHorizontalLine(x, '|', ' ', '|')
+	printHorizontalLine(x, 'o', '-', 'o')
 	for i := 0; i < y-2; i++ {
 		printHorizontalLine(x, '|', ' ', '|')
 	}
